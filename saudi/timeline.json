@@ -1,0 +1,1744 @@
+[
+  {
+    "id": 1,
+    "start": 0,
+    "end": 90,
+    "title": "SAUDI ARABIA",
+    "asset": "s00.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.185
+    ],
+    "fx": "wind",
+    "dark": 0,
+    "kind": 2,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Rub al Khali at sunrise. Extreme wide, low-oblique aerial telephoto, a single glowing orange dune crest, its face rippling in beautiful scalloped S curves down to the bottom. Four tiny sharply delineated Arabian dromedaries in single file led by a small Bedouin walker just RIGHT of center atop that ridge against a deep petrol blue and peach gradient real morning sky. Real scale, all silhouettes have breathing room. Long blue-purple shadows down the dune face, airborne sand blowing left, dreamlike, minimal, unforgettable.",
+    "motion": "Track through the depth mesh with image-plane travel (108, -22), dolly factor 0.19, vertical arc 15. Protect all four borders. Drift fine sand left over the ridge. 30 fps, use 90 frames. Match cut to A GRAIN OF SAND. Avoid morphing and flicker. Shoot a continuous 180 frames. Put the first 90 at the end and the rest at the opening.",
+    "take": "First composition. Full frame.",
+    "province": "",
+    "research": [
+      "des"
+    ],
+    "camera": [
+      108.0,
+      -22.0,
+      0.19,
+      15.0
+    ]
+  },
+  {
+    "id": 2,
+    "start": 90,
+    "end": 135,
+    "title": "A GRAIN OF SAND",
+    "asset": "s01.png",
+    "sound": "none",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.415,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "wind",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. An extreme closeup of a sunlit small ridge of Saudi desert sand seen at sand level, the individual crystalline orange and copper grains razor sharp and sparkling right on the crest, slight trickle of airborne grains sparkling in side light on the FAR RIGHT. The background is optically blurred dark peacock blue shadows of more distant dunes, very clean quiet center. A huge world in a grain of sand.",
+    "motion": "Track through the depth mesh with image-plane travel (-73, 18), dolly factor 0.12, vertical arc -9. Protect all four borders. Drift fine sand left over the ridge and match the curve into DIRIYAH. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Eastern Province",
+    "research": [
+      "des"
+    ],
+    "camera": [
+      -73.0,
+      18.0,
+      0.12,
+      -9.0
+    ]
+  },
+  {
+    "id": 3,
+    "start": 135,
+    "end": 180,
+    "title": "DIRIYAH",
+    "asset": "s02.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "light",
+    "dark": 0,
+    "kind": 1,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. At-Turaif, Diriyah. Authentic Najdi mud brick palaces and rectangular battlements with triangular holes and white details tightly grouped along a gentle hill, viewed across date palms, sunlit terracotta in warm low afternoon sun, staggered skyline making the broad arc. Complete architecture against deep clear azure sky with faint warm clouds, textured foreground palms. No domes or minarets, no towers of a modern city.",
+    "motion": "Track through the depth mesh with image-plane travel (-100, 40), dolly factor 0.11, vertical arc 11. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into NAJDI DOORS. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Riyadh",
+    "research": [
+      "dir"
+    ],
+    "camera": [
+      -100.0,
+      40.0,
+      0.11,
+      11.0
+    ]
+  },
+  {
+    "id": 4,
+    "start": 180,
+    "end": 210,
+    "title": "NAJDI DOORS",
+    "asset": "s03.png",
+    "sound": "tap",
+    "view": "detail",
+    "ink": true,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "glint",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Macro portrait of the round upper part of a traditional hand painted Najdi wooden door in Diriyah, Saudi Arabia, an arched band of hand painted geometric ochre, lapis, muted turquoise, vermilion and ivory triangles on aged deep reddish wood and old brass studs. Morning sunlight from left grazing carved wood grain. Above arch is dark naturally shadowed textured earthen facade. No writing.",
+    "motion": "Open on gold contours on navy and resolve into color on frames 6 to 8. Track through the depth mesh with image-plane travel (27, 46), dolly factor -0.15, vertical arc -14. Protect all four borders. Sweep a restrained reflection from left to right across the detail and match the curve into AL SADU WEAVING. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Riyadh",
+    "research": [
+      "dir"
+    ],
+    "camera": [
+      27.0,
+      46.0,
+      -0.15,
+      -14.0
+    ]
+  },
+  {
+    "id": 5,
+    "start": 210,
+    "end": 240,
+    "title": "AL SADU WEAVING",
+    "asset": "s04.png",
+    "sound": "none",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "light",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Super closeup of a roll of Al Sadu Bedouin weaving, richly tactile wool fibres, black ivory and ruby red geometric desert diamonds and narrow stripes, wool textile draped tightly over a rounded cushion forming the crest. Red and amber out-of-focus tent interior behind, exquisite threads in side light.",
+    "motion": "Track through the depth mesh with image-plane travel (108, -15), dolly factor 0.065, vertical arc 8. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into SPINNING WOOL. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Riyadh",
+    "research": [
+      "s"
+    ],
+    "camera": [
+      108.0,
+      -15.0,
+      0.065,
+      8.0
+    ]
+  },
+  {
+    "id": 6,
+    "start": 240,
+    "end": 270,
+    "title": "SPINNING WOOL",
+    "asset": "s05.png",
+    "sound": "none",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.18
+    ],
+    "fx": "glint",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Close detail of artisan hands spinning a fuzzy yarn of natural ivory sheep wool on a wooden spindle. A rounded bundle of unspun wool crests below, both hands entirely visible to either side below center, black sleeves with red woven trim. Dark terracotta tent bokeh with warm side light.",
+    "motion": "Track through the depth mesh with image-plane travel (75, -23), dolly factor -0.048, vertical arc 6. Protect all four borders. Sweep a restrained reflection from left to right across the detail and match the curve into BURAIDAH MARKET. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Riyadh",
+    "research": [
+      "s"
+    ],
+    "camera": [
+      75.0,
+      -23.0,
+      -0.048,
+      6.0
+    ]
+  },
+  {
+    "id": 7,
+    "start": 270,
+    "end": 300,
+    "title": "BURAIDAH MARKET",
+    "asset": "s06.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.14
+    ],
+    "fx": "light",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Buraidah in Al Qassim. Wide documentary photograph of a date market in warm morning sun. Row after row of open yellow boxes overflowing with fresh amber dates, foreground stacked like a hill, two Saudi merchants in white thobes talking on the far right in the middle distance under a vast shaded open-sided shed, soft focus. No signs.",
+    "motion": "Track through the depth mesh with image-plane travel (-115, -26), dolly factor 0.115, vertical arc 15. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into SUKKARI DATES. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Al Qassim",
+    "research": [
+      "q"
+    ],
+    "camera": [
+      -115.0,
+      -26.0,
+      0.115,
+      15.0
+    ]
+  },
+  {
+    "id": 8,
+    "start": 300,
+    "end": 330,
+    "title": "SUKKARI DATES",
+    "asset": "s07.png",
+    "sound": "none",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "glint",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Glowing translucent honey-gold fresh sukkari dates piled up like a small hill in a palm fibre basket. Super macro of crinkled golden skins with natural highlights. Luminous dark jade-green grove bokeh behind. No other fruit.",
+    "motion": "Track through the depth mesh with image-plane travel (-80, 15), dolly factor 0.145, vertical arc 8. Protect all four borders. Sweep a restrained reflection from left to right across the detail and match the curve into AL AHSA OASIS. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Al Qassim",
+    "research": [
+      "q"
+    ],
+    "camera": [
+      -80.0,
+      15.0,
+      0.145,
+      8.0
+    ]
+  },
+  {
+    "id": 9,
+    "start": 330,
+    "end": 360,
+    "title": "AL AHSA OASIS",
+    "asset": "s08.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "mist",
+    "dark": 1,
+    "kind": 1,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Vast lush Al Ahsa oasis, eastern Saudi Arabia. High view over a sea of vibrant date palms on a gentle rounded rise, warm apricot-pink dawn sky, sandstone mesa slopes behind touched by haze, a shaft of golden light illuminating individual vivid fronds, irrigation channel entering from lower left.",
+    "motion": "Track through the depth mesh with image-plane travel (-98, 42), dolly factor 0.125, vertical arc 18. Protect all four borders. Drift soft mist across the middle distance and match the curve into POTTERY. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Eastern Province",
+    "research": [
+      "e"
+    ],
+    "camera": [
+      -98.0,
+      42.0,
+      0.125,
+      18.0
+    ]
+  },
+  {
+    "id": 10,
+    "start": 360,
+    "end": 405,
+    "title": "POTTERY",
+    "asset": "s09.png",
+    "sound": "tap",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.182
+    ],
+    "fx": "glint",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Strictly object closeup of a potter's rotating low rounded terracotta wet urn on a pottery wheel at a pottery workshop in Al Ahsa, eastern Saudi Arabia. Side view. Only two complete hands enter from the far left, shaping the glistening wet clay at left. No faces, no heads, no human body in frame. Upper 40 percent is all creamy defocused rich blue dark teal workshop background. Warm golden sunlight grazing the wet concentric rings on the clay. Quietly beautiful.",
+    "motion": "Track through the depth mesh with image-plane travel (65, -19), dolly factor 0.095, vertical arc 10. Protect all four borders. Sweep a restrained reflection from left to right across the detail and match the curve into AL QARAH MOUNTAIN. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "Second composition. Isolate hands and wheel to avoid a clipped head.",
+    "province": "Eastern Province",
+    "research": [
+      "p"
+    ],
+    "camera": [
+      65.0,
+      -19.0,
+      0.095,
+      10.0
+    ]
+  },
+  {
+    "id": 11,
+    "start": 405,
+    "end": 435,
+    "title": "AL QARAH MOUNTAIN",
+    "asset": "s10.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.695
+    ],
+    "fx": "light",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Al Qarah mountain, Al Ahsa, eastern Arabia. Breathtaking cream-colored eroded limestone pillars of a narrow walkable gorge glow amber, the opening of the cave forming an inverted U arch framing luminous sunlight and a single tiny visitor in white thobe seen walking away at the foot with head and feet in frame. Natural rock, no construction.",
+    "motion": "Track through the depth mesh with image-plane travel (34, 78), dolly factor 0.135, vertical arc 13. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into JUBBAH ROCK ART. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Eastern Province",
+    "research": [
+      "e"
+    ],
+    "camera": [
+      34.0,
+      78.0,
+      0.135,
+      13.0
+    ]
+  },
+  {
+    "id": 12,
+    "start": 435,
+    "end": 465,
+    "title": "JUBBAH ROCK ART",
+    "asset": "s11.png",
+    "sound": "tap",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "light",
+    "dark": 1,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Jubbah, Hail region, a close detail of an ancient flat desert sandstone panel gently rounded at its upper edge, a few small authentic looking ancient lightly pecked wild ibex with graceful curved horns in side view as weathered pale patina on warm umber rock. Archeological documentary. Out of focus blue mountains beyond. No runes, no words, no modern drawing.",
+    "motion": "Track through the depth mesh with image-plane travel (-106, -7), dolly factor 0.053, vertical arc 10. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into THE GREAT NAFUD. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Hail",
+    "research": [
+      "h"
+    ],
+    "camera": [
+      -106.0,
+      -7.0,
+      0.053,
+      10.0
+    ]
+  },
+  {
+    "id": 13,
+    "start": 465,
+    "end": 495,
+    "title": "THE GREAT NAFUD",
+    "asset": "s12.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.435,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "wind",
+    "dark": 1,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Grand telephoto panorama of Hail great Nefud dunes: one rounded sinuous crimson dune in foreground, gradients from copper light to violet, layers of undulating orange and ochre dunes behind, far blue mountain silhouettes and pale lavender horizon at dusk. Pure untouched space, no animals, no people.",
+    "motion": "Track through the depth mesh with image-plane travel (-143, 20), dolly factor 0.122, vertical arc 12. Protect all four borders. Drift fine sand left over the ridge and match the curve into NORTHERN SPRING. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Hail",
+    "research": [
+      "des"
+    ],
+    "camera": [
+      -143.0,
+      20.0,
+      0.122,
+      12.0
+    ]
+  },
+  {
+    "id": 14,
+    "start": 495,
+    "end": 525,
+    "title": "NORTHERN SPRING",
+    "asset": "s13.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "light",
+    "dark": 1,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. The spring steppe after rain near Arar in the Northern Borders of Saudi Arabia, low intimate camera brushing a rounded hill carpeted with thousands of small white chamomile-like yellow-centered daisies, some violet wildflowers mixed among the green foliage. Soft golden sunrise, cool turquoise atmospheric natural sky with sparse pearl clouds. No buildings.",
+    "motion": "Track through the depth mesh with image-plane travel (-114, 37), dolly factor 0.1, vertical arc 17. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into AL JOUF OLIVES. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Northern Borders",
+    "research": [
+      "fl"
+    ],
+    "camera": [
+      -114.0,
+      37.0,
+      0.1,
+      17.0
+    ]
+  },
+  {
+    "id": 15,
+    "start": 525,
+    "end": 555,
+    "title": "AL JOUF OLIVES",
+    "asset": "s14.png",
+    "sound": "none",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.31,
+      0.19
+    ],
+    "fx": "glint",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Al Jawf olive farm at sunset. Intimate branch of silvery olive leaves carrying a cluster of smooth green and violet-black olives hanging diagonally from right curving over center. A soft creamy and muted emerald orchard behind. Realistic macro still, pin sharp olive skins and tiny drops. Quiet dark green at upper center.",
+    "motion": "Track through the depth mesh with image-plane travel (82, 14), dolly factor -0.051, vertical arc -8. Protect all four borders. Sweep a restrained reflection from left to right across the detail and match the curve into MARID CASTLE. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Al Jouf",
+    "research": [
+      "j"
+    ],
+    "camera": [
+      82.0,
+      14.0,
+      -0.051,
+      -8.0
+    ]
+  },
+  {
+    "id": 16,
+    "start": 555,
+    "end": 585,
+    "title": "MARID CASTLE",
+    "asset": "s15.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.147
+    ],
+    "fx": "light",
+    "dark": 0,
+    "kind": 1,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Marid Castle, Dumat Al Jandal in Saudi Arabia. A sunlit historical hilltop fortress with cylindrical tapered tawny stone towers above rough tan low walls, broken rock and low palms along base, forms gentle arch against cobalt sky. Desert plateau, majestic distant view, no modern buildings, absolutely no flags.",
+    "motion": "Track through the depth mesh with image-plane travel (-92, -23), dolly factor -0.1, vertical arc 13. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into WADI AL DISAH. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Al Jouf",
+    "research": [
+      "j"
+    ],
+    "camera": [
+      -92.0,
+      -23.0,
+      -0.1,
+      13.0
+    ]
+  },
+  {
+    "id": 17,
+    "start": 585,
+    "end": 630,
+    "title": "WADI AL DISAH",
+    "asset": "s16.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.49,
+      0.18
+    ],
+    "fx": "mist",
+    "dark": 1,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Wadi Al Disah in the Tabuk region of Saudi Arabia. A lush oasis of vivid green palms swelling into a rounded hill at the bottom of towering vertical orange-red sandstone rock walls on both sides, luminous peach misty air between the cliffs at center, a slender glinting stream through the foreground reeds. Grand scale.",
+    "motion": "Track through the depth mesh with image-plane travel (-125, 37), dolly factor 0.09, vertical arc 16. Protect all four borders. Drift soft mist across the middle distance and match the curve into HEGRA. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Tabuk",
+    "research": [
+      "d"
+    ],
+    "camera": [
+      -125.0,
+      37.0,
+      0.09,
+      16.0
+    ]
+  },
+  {
+    "id": 18,
+    "start": 630,
+    "end": 675,
+    "title": "HEGRA",
+    "asset": "s17.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": true,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "light",
+    "dark": 1,
+    "kind": 1,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Distant panoramic view of Hegra, Qasr Al Farid archaeological site in AlUla, Saudi Arabia, at dawn. A SINGLE solitary Nabataean tomb four pilasters and stepped crenellation with dark small doorway carved in a roughly rounded irregular glowing rose-gold sandstone boulder standing in a level stretch of desert. CRITICAL: scale of rock SMALL, bottom of rock on the sand at 83 percent, top edge of rock at 39 percent. Enormous luminous blue sky fills upper two fifths. Soft streaks of clouds, warm light across the carved face, very distant hills and soft long shadow on sand. Completely visible entire rock surrounded by air, strong sense of scale. No people.",
+    "motion": "Open on gold contours on navy and resolve into color on frames 6 to 8. Track through the depth mesh with image-plane travel (63, 42), dolly factor 0.12, vertical arc -6. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into LAYERS OF TIME. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "Second composition. Use a distant viewpoint to retain the rock and sky.",
+    "province": "Madinah",
+    "research": [
+      "a",
+      "dir"
+    ],
+    "camera": [
+      63.0,
+      42.0,
+      0.12,
+      -6.0
+    ]
+  },
+  {
+    "id": 19,
+    "start": 675,
+    "end": 705,
+    "title": "LAYERS OF TIME",
+    "asset": "s18.png",
+    "sound": "none",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "glint",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Intimate detail of eroded AlUla sandstone, an undulating curving crest of red and burnt umber strata with thin wavy pale veins across the whole picture, exquisite geological texture, shadowed rock recesses in upper half natural deep plum, almost abstract but photographic.",
+    "motion": "Track through the depth mesh with image-plane travel (146, 3), dolly factor 0.14, vertical arc -9. Protect all four borders. Sweep a restrained reflection from left to right across the detail and match the curve into ELEPHANT ROCK. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Madinah",
+    "research": [
+      "a"
+    ],
+    "camera": [
+      146.0,
+      3.0,
+      0.14,
+      -9.0
+    ]
+  },
+  {
+    "id": 20,
+    "start": 705,
+    "end": 735,
+    "title": "ELEPHANT ROCK",
+    "asset": "s19.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.704
+    ],
+    "fx": "light",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Elephant Rock, Jabal AlFil near AlUla. Wide distant establishing shot of the complete familiar huge red rock formation with a single tall slender trunk on left connected by a narrow high arch to the bulky rounded body on right, sitting on level warm desert sand. Deep lilac twilight afterglow, a few tiny pools of warm light by outdoor seating far below, entire formation visible. Not an animal.",
+    "motion": "Track through the depth mesh with image-plane travel (71, -45), dolly factor -0.092, vertical arc -9. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into BALLOONS OVER ALULA. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Madinah",
+    "research": [
+      "a"
+    ],
+    "camera": [
+      71.0,
+      -45.0,
+      -0.092,
+      -9.0
+    ]
+  },
+  {
+    "id": 21,
+    "start": 735,
+    "end": 765,
+    "title": "BALLOONS OVER ALULA",
+    "asset": "s20.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.45,
+      0.15
+    ],
+    "fx": "mist",
+    "dark": 1,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Several colorful hot air balloons over AlUla at dawn from a high aerial viewpoint. The curved gently ribbed crown of one red ochre and ivory striped balloon fills foreground lower half; two much smaller whole balloons on left and far right float above a distant green oasis threaded between rose-colored cliffs in blue haze. Omit logos entirely.",
+    "motion": "Track through the depth mesh with image-plane travel (82, 89), dolly factor -0.095, vertical arc 0. Protect all four borders. Drift soft mist across the middle distance and match the curve into THE RED SEA. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Madinah",
+    "research": [
+      "a"
+    ],
+    "camera": [
+      82.0,
+      89.0,
+      -0.095,
+      0.0
+    ]
+  },
+  {
+    "id": 22,
+    "start": 765,
+    "end": 795,
+    "title": "THE RED SEA",
+    "asset": "s21.png",
+    "sound": "surf",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.45,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "coast",
+    "dark": 0,
+    "kind": 1,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Vertical top down aerial over a pristine uninhabited Saudi Red Sea coastline. A curved headland of white coral sand like a perfect pale crescent reaching up from bottom, a delicate scallop of foamy surf traces the edge, turquoise shallows deepening into dark lapis clear water above. Tiny shadows of reefs under water, one edge lit by sun. No islands in upper half, no text.",
+    "motion": "Track through the depth mesh with image-plane travel (54, -83), dolly factor 0.16, vertical arc 5. Protect all four borders. Ripple reflected light along the shoreline and match the curve into CORAL REEFS. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Tabuk",
+    "research": [
+      "f"
+    ],
+    "camera": [
+      54.0,
+      -83.0,
+      0.16,
+      5.0
+    ]
+  },
+  {
+    "id": 23,
+    "start": 795,
+    "end": 825,
+    "title": "CORAL REEFS",
+    "asset": "s22.png",
+    "sound": "none",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "reef",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Underwater Red Sea wildlife photo. An exuberant round coral bommie with healthy orange-red fan corals, lavender branching corals and pink soft corals below, a scattering of tiny bright orange anthias fish off to the left, rays of sunlight filtering from top right in clear deep cobalt blue sea. Immersive and convincing dive photography.",
+    "motion": "Track through the depth mesh with image-plane travel (-96, 38), dolly factor 0.12, vertical arc 16. Protect all four borders. Let refracted light move underwater as fine particles rise and match the curve into GREEN SEA TURTLE. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Jazan",
+    "research": [
+      "f"
+    ],
+    "camera": [
+      -96.0,
+      38.0,
+      0.12,
+      16.0
+    ]
+  },
+  {
+    "id": 24,
+    "start": 825,
+    "end": 855,
+    "title": "GREEN SEA TURTLE",
+    "asset": "s23.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "reef",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Underwater Saudi Red Sea. One magnificent green sea turtle in side profile gliding from left to right above a beautifully lit coral garden. Complete limbs, shell, face and both flippers visible with space to swim. Rounded mottled bronze shell forms the arc. Crystal clear dark teal water with refracted sunbeams across the top.",
+    "motion": "Track through the depth mesh with image-plane travel (101, -20), dolly factor 0.019, vertical arc 9. Protect all four borders. Let refracted light move underwater as fine particles rise and match the curve into FARASAN ISLANDS. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Jazan",
+    "research": [
+      "f"
+    ],
+    "camera": [
+      101.0,
+      -20.0,
+      0.019,
+      9.0
+    ]
+  },
+  {
+    "id": 25,
+    "start": 855,
+    "end": 885,
+    "title": "FARASAN ISLANDS",
+    "asset": "s24.png",
+    "sound": "surf",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.158
+    ],
+    "fx": "water",
+    "dark": 1,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Farasan Islands in Jazan. Low wooden traditional turquoise and white fishing boat with a curved bow beached on a luminous coral sand spit, quiet clear sea and a backdrop of low mangroves. A single fisherman seen from behind on right in white shirt arranging his net, head and feet visible. Sunrise apricot sky with pale violet clouds. Coastal documentary, no writing.",
+    "motion": "Track through the depth mesh with image-plane travel (103, 41), dolly factor -0.097, vertical arc 9. Protect all four borders. Let reflections shimmer on the water below the boat and match the curve into HISTORIC JEDDAH. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Jazan",
+    "research": [
+      "f"
+    ],
+    "camera": [
+      103.0,
+      41.0,
+      -0.097,
+      9.0
+    ]
+  },
+  {
+    "id": 26,
+    "start": 885,
+    "end": 915,
+    "title": "HISTORIC JEDDAH",
+    "asset": "s25.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.726
+    ],
+    "fx": "light",
+    "dark": 0,
+    "kind": 1,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Historic Jeddah Al Balad. Luminous ancient coral stone houses with projecting teal and walnut carved timber rawasheen crowd a curving sloped market lane at blue hour. Frame the street through an authentic low archway, glowing brass lanterns, two tiny pedestrians in white at the end, no lettering or signs of any kind.",
+    "motion": "Track through the depth mesh with image-plane travel (-73, 38), dolly factor 0.085, vertical arc 9. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into WOODEN ROSHANS. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Makkah",
+    "research": [
+      "dir",
+      "w"
+    ],
+    "camera": [
+      -73.0,
+      38.0,
+      0.085,
+      9.0
+    ]
+  },
+  {
+    "id": 27,
+    "start": 915,
+    "end": 945,
+    "title": "WOODEN ROSHANS",
+    "asset": "s26.png",
+    "sound": "none",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.39,
+      0.17
+    ],
+    "fx": "glint",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Intimate upward detail of the arched crown of a turquoise carved wooden roshan in Al Balad Jeddah, exquisite pierced Islamic openwork glowing in low sunlight, little pools of gold through the geometric lattice. Olive shaded wall fills upper center. No script.",
+    "motion": "Track through the depth mesh with image-plane travel (48, 68), dolly factor -0.1, vertical arc 8. Protect all four borders. Sweep a restrained reflection from left to right across the detail and match the curve into TAIF ROSES. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Makkah",
+    "research": [
+      "w"
+    ],
+    "camera": [
+      48.0,
+      68.0,
+      -0.1,
+      8.0
+    ]
+  },
+  {
+    "id": 28,
+    "start": 945,
+    "end": 975,
+    "title": "TAIF ROSES",
+    "asset": "s27.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "light",
+    "dark": 1,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Rose gardens of the Taif highlands, Saudi Arabia in spring. A traditional round woven basket spilling with pale pink damask roses with lush folded petals, pink arc below center, soft focus flowering bushes and amber rays in mountain mist behind. One farmer hand on far right holding a flower. Low intimate field view.",
+    "motion": "Track through the depth mesh with image-plane travel (106, 7), dolly factor 0.084, vertical arc -8. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into A DROP OF DEW. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Makkah",
+    "research": [
+      "t"
+    ],
+    "camera": [
+      106.0,
+      7.0,
+      0.084,
+      -8.0
+    ]
+  },
+  {
+    "id": 29,
+    "start": 975,
+    "end": 1005,
+    "title": "A DROP OF DEW",
+    "asset": "s28.png",
+    "sound": "none",
+    "view": "detail",
+    "ink": false,
+    "accent": "flare",
+    "anchor": [
+      0.529,
+      0.317
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.152
+    ],
+    "fx": "glint",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Extreme 100mm macro in a Taif garden. One half opened deep blush pink damask rose, the curved velvety petal carrying a single glistening spherical dewdrop centered on its highest point. Golden first light, lush dark emerald bokeh behind. Perfectly sharp dew reflecting petals, tender and minimal.",
+    "motion": "Track through the depth mesh with image-plane travel (-62, 18), dolly factor 0.08, vertical arc 5. Protect all four borders. Sweep a restrained reflection from left to right across the detail at the rim of the droplet and match the curve into THEE AIN. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Makkah",
+    "research": [
+      "t"
+    ],
+    "camera": [
+      -62.0,
+      18.0,
+      0.08,
+      5.0
+    ]
+  },
+  {
+    "id": 30,
+    "start": 1005,
+    "end": 1050,
+    "title": "THEE AIN",
+    "asset": "s29.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.465,
+      0.14
+    ],
+    "fx": "mist",
+    "dark": 1,
+    "kind": 1,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Thee Ain traditional village of Al Baha in southwest Saudi Arabia. Warm light on a large group of historic dark layered flat-roofed stone houses cascading on a round bright white marble outcrop above green banana plantations. Whole hill visible with surrounding hazy blue mountains of the Sarawat. No modern structures.",
+    "motion": "Track through the depth mesh with image-plane travel (-91, 32), dolly factor 0.11, vertical arc 8. Protect all four borders. Drift soft mist across the middle distance and match the curve into AL BAHA FORESTS. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Al Baha",
+    "research": [
+      "b"
+    ],
+    "camera": [
+      -91.0,
+      32.0,
+      0.11,
+      8.0
+    ]
+  },
+  {
+    "id": 31,
+    "start": 1050,
+    "end": 1095,
+    "title": "AL BAHA FORESTS",
+    "asset": "s30.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "mist",
+    "dark": 1,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Juniper woodland of the Al Baha highlands, southwest Saudi Arabia. Low rolling crown of rugged mountain forest, green gnarled junipers, towering mist, god rays in pale morning gold filtering through layers of blue slopes in the distance. A cool green change of pace, wide aerial.",
+    "motion": "Track through the depth mesh with image-plane travel (-125, -38), dolly factor 0.14, vertical arc 13. Protect all four borders. Drift soft mist across the middle distance and match the curve into RIJAL ALMAA. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Al Baha",
+    "research": [
+      "b"
+    ],
+    "camera": [
+      -125.0,
+      -38.0,
+      0.14,
+      13.0
+    ]
+  },
+  {
+    "id": 32,
+    "start": 1095,
+    "end": 1140,
+    "title": "RIJAL ALMAA",
+    "asset": "s31.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.32,
+      0.16
+    ],
+    "fx": "light",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Rijal Almaa heritage village in Asir, southwest Saudi Arabia. Cluster of tall and narrow traditional multi-story fort houses in dark stacked stone with horizontal courses of white quartz, small bright blue and brown windows, cascading over a green hill with a terraced path. Whole village against dark misty mountain slopes beyond. Warm gentle sunlight.",
+    "motion": "Track through the depth mesh with image-plane travel (97, 20), dolly factor -0.09, vertical arc -13. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into AL QATT AL ASIRI. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Asir",
+    "research": [
+      "r"
+    ],
+    "camera": [
+      97.0,
+      20.0,
+      -0.09,
+      -13.0
+    ]
+  },
+  {
+    "id": 33,
+    "start": 1140,
+    "end": 1170,
+    "title": "AL QATT AL ASIRI",
+    "asset": "s32.png",
+    "sound": "tap",
+    "view": "detail",
+    "ink": true,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.148
+    ],
+    "fx": "glint",
+    "dark": 1,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. An Asiri craftswoman in black sleeves with bright embroidery carefully painting a real Al Qatt Al Asiri mural, close on one human right hand with thin paintbrush at right edge. Bright flat geometric little stripes triangles in green blue red and yellow with black outlines on white plaster run around a curved low plaster arch. Warm light, creamy shaded empty plaster above.",
+    "motion": "Open on gold contours on navy and resolve into color on frames 6 to 8. Track through the depth mesh with image-plane travel (-44, 23), dolly factor 0.092, vertical arc 5. Protect all four borders. Sweep a restrained reflection from left to right across the detail and match the curve into FIFA MOUNTAINS. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Asir",
+    "research": [
+      "o",
+      "r"
+    ],
+    "camera": [
+      -44.0,
+      23.0,
+      0.092,
+      5.0
+    ]
+  },
+  {
+    "id": 34,
+    "start": 1170,
+    "end": 1200,
+    "title": "FIFA MOUNTAINS",
+    "asset": "s33.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.19
+    ],
+    "fx": "mist",
+    "dark": 1,
+    "kind": 1,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. High green terraced farms on the steep slopes of Jazan’s Fifa mountains, southern Saudi Arabia. Contours of stone terraces filled with deep jungle-green coffee bushes sweep across a rounded ridge, with tiny local cylindrical stone tower house far right. Backlit sunbeams over misty blue mountains in distance. No Asian architecture.",
+    "motion": "Track through the depth mesh with image-plane travel (-128, 45), dolly factor 0.126, vertical arc 11. Protect all four borders. Drift soft mist across the middle distance and match the curve into KHAWLANI COFFEE. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Jazan",
+    "research": [
+      "g"
+    ],
+    "camera": [
+      -128.0,
+      45.0,
+      0.126,
+      11.0
+    ]
+  },
+  {
+    "id": 35,
+    "start": 1200,
+    "end": 1245,
+    "title": "KHAWLANI COFFEE",
+    "asset": "s34.png",
+    "sound": "none",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.166
+    ],
+    "fx": "glint",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. A curving spray of juicy red ripe coffee cherries in closeup on the branch of a Khawlani arabica coffee bush in the Jazan highlands. Real pairs of berries, a few yellow and green, glossy leaves, copper rim light and forest green bokeh above. Luminous botanical photo.",
+    "motion": "Track through the depth mesh with image-plane travel (-71, 24), dolly factor 0.091, vertical arc 8. Protect all four borders. Sweep a restrained reflection from left to right across the detail and match the curve into THE ROAST. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Jazan",
+    "research": [
+      "c"
+    ],
+    "camera": [
+      -71.0,
+      24.0,
+      0.091,
+      8.0
+    ]
+  },
+  {
+    "id": 36,
+    "start": 1245,
+    "end": 1290,
+    "title": "THE ROAST",
+    "asset": "s35.png",
+    "sound": "sizzle",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.49,
+      0.155
+    ],
+    "fx": "steam",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Very close on a broad black shallow metal pan full of lightly golden roasted Saudi coffee beans, pale cinnamon and caramel color, low blue smoke trailing from the beans, deep glowing coals at lower edge. Round back rim makes the arc. Dark warm bokeh with glowing firelight at far right. No container labels.",
+    "motion": "Track through the depth mesh with image-plane travel (91, -24), dolly factor 0.088, vertical arc 12. Protect all four borders. Lift translucent wisps away from the lettering and match the curve into THE DALLAH. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Jazan",
+    "research": [
+      "c"
+    ],
+    "camera": [
+      91.0,
+      -24.0,
+      0.088,
+      12.0
+    ]
+  },
+  {
+    "id": 37,
+    "start": 1290,
+    "end": 1335,
+    "title": "THE DALLAH",
+    "asset": "s36.png",
+    "sound": "china",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.65,
+      0.185
+    ],
+    "fx": "light",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Saudi coffee ritual, intimate still life at a desert camp. Entire gleaming brass traditional Saudi dallah pot on left with long elegant curved spout and tall lid, small white finjan cups to right. Place them on a rounded woven red rug laid over a small low circular table, one distant flame in background, deep blue and honey twilight. No lettering. All objects uncropped.",
+    "motion": "Track through the depth mesh with image-plane travel (-91, -9), dolly factor 0.074, vertical arc -10. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into SAUDI COFFEE. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Jazan",
+    "research": [
+      "c"
+    ],
+    "camera": [
+      -91.0,
+      -9.0,
+      0.074,
+      -10.0
+    ]
+  },
+  {
+    "id": 38,
+    "start": 1335,
+    "end": 1365,
+    "title": "SAUDI COFFEE",
+    "asset": "s37.png",
+    "sound": "china",
+    "view": "detail",
+    "ink": false,
+    "accent": "pour",
+    "anchor": [
+      0.717,
+      0.65
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.167
+    ],
+    "fx": "steam",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Macro view of golden pale Saudi coffee pouring into one handleless ivory finjan cup with thin gold rim seen slightly from above. Fine luminous stream enters off-center at far right from the tip of a long brass dallah spout. The rear lip of the cup forms a broad arc, ripples reflecting gold, dark red majlis bokeh behind. No hand, no text.",
+    "motion": "Track through the depth mesh with image-plane travel (15, -15), dolly factor 0.084, vertical arc 6. Protect all four borders. Lift translucent wisps away from the lettering with ripples at the pour point and match the curve into NAJRAN. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Jazan",
+    "research": [
+      "c"
+    ],
+    "camera": [
+      15.0,
+      -15.0,
+      0.084,
+      6.0
+    ]
+  },
+  {
+    "id": 39,
+    "start": 1365,
+    "end": 1395,
+    "title": "NAJRAN",
+    "asset": "s38.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.71
+    ],
+    "fx": "light",
+    "dark": 0,
+    "kind": 1,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Najran in southern Saudi Arabia. A cluster of tall multi-story tapering mud-brick traditional Najrani tower houses with white painted parapets and small windows, rising above a rounded canopy of palm leaves. Ochre escarpments and soft lilac sunset skies in the distance. Gentle pools of sunlight on the front facades.",
+    "motion": "Track through the depth mesh with image-plane travel (-85, 46), dolly factor 0.115, vertical arc 11. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into PALM WEAVING. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Najran",
+    "research": [
+      "nj"
+    ],
+    "camera": [
+      -85.0,
+      46.0,
+      0.115,
+      11.0
+    ]
+  },
+  {
+    "id": 40,
+    "start": 1395,
+    "end": 1425,
+    "title": "PALM WEAVING",
+    "asset": "s39.png",
+    "sound": "none",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.53,
+      0.14
+    ],
+    "fx": "glint",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Macro photograph of two older hands delicately braiding straw-colored date palm strips into a rounded woven traditional palm basket at a Saudi craft workshop. The half finished basket fills the bottom half. Soft amber light falls across the fibres. Both relaxed hands visible on either side, dark walnut bokeh behind.",
+    "motion": "Track through the depth mesh with image-plane travel (71, 33), dolly factor 0.084, vertical arc -9. Protect all four borders. Sweep a restrained reflection from left to right across the detail and match the curve into INCENSE. 30 fps, use 30 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Najran",
+    "research": [
+      "nj"
+    ],
+    "camera": [
+      71.0,
+      33.0,
+      0.084,
+      -9.0
+    ]
+  },
+  {
+    "id": 41,
+    "start": 1425,
+    "end": 1470,
+    "title": "INCENSE",
+    "asset": "s40.png",
+    "sound": "none",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.51,
+      0.17
+    ],
+    "fx": "steam",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Close up of a small octagonal brass and wood Saudi mabkhara incense burner on a table, dark agarwood chips and glowing ember, one silver wisp of smoke curling off to left. Deeply carved geometric facets on brass. Soft gold lamplight against cool peacock blue bokeh. Top of burner at middle of frame, full object in view.",
+    "motion": "Track through the depth mesh with image-plane travel (-82, -12), dolly factor 0.085, vertical arc 9. Protect all four borders. Lift translucent wisps away from the lettering and match the curve into OUD STRINGS. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Najran",
+    "research": [
+      "nj"
+    ],
+    "camera": [
+      -82.0,
+      -12.0,
+      0.085,
+      9.0
+    ]
+  },
+  {
+    "id": 42,
+    "start": 1470,
+    "end": 1515,
+    "title": "OUD STRINGS",
+    "asset": "s41.png",
+    "sound": "none",
+    "view": "detail",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.49,
+      0.18
+    ],
+    "fx": "glint",
+    "dark": 1,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. A real Saudi oud player in a white thobe, intimate instrument detail from the front. Honey colored pear-shaped oud soundboard on lower half with single large intricate round wooden rosette and pairs of fine strings, a musician’s right hand holding a white risha pick near the strings. Warm stage lights in deep indigo bokeh. No face needed. Not a guitar.",
+    "motion": "Track through the depth mesh with image-plane travel (94, 14), dolly factor 0.081, vertical arc 6. Protect all four borders. Sweep a restrained reflection from left to right across the detail and match the curve into RIYADH. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Riyadh",
+    "research": [
+      "ry"
+    ],
+    "camera": [
+      94.0,
+      14.0,
+      0.081,
+      6.0
+    ]
+  },
+  {
+    "id": 43,
+    "start": 1515,
+    "end": 1560,
+    "title": "RIYADH",
+    "asset": "s42.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.3,
+      0.18
+    ],
+    "fx": "glint",
+    "dark": 1,
+    "kind": 1,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Modern Riyadh in golden late afternoon, wide distant skyline of the glass high rises of King Abdullah Financial District with their faceted angular architecture glinting, gently rising group of towers in center, low sand-colored buildings in front, soft tangerine to lilac sky, all tops visible. No legible signs.",
+    "motion": "Track through the depth mesh with image-plane travel (-118, 33), dolly factor -0.115, vertical arc -10. Protect all four borders. Sweep a restrained reflection from left to right across the detail and match the curve into RIYADH METRO. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Riyadh",
+    "research": [
+      "i"
+    ],
+    "camera": [
+      -118.0,
+      33.0,
+      -0.115,
+      -10.0
+    ]
+  },
+  {
+    "id": 44,
+    "start": 1560,
+    "end": 1605,
+    "title": "RIYADH METRO",
+    "asset": "s43.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.154
+    ],
+    "fx": "light",
+    "dark": 1,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Modern Riyadh Metro above the city, sunset blue hour. A full sleek silver metro train with dark black windshield and blue accents gliding towards us on a gracefully curving concrete viaduct, distant city lights sparkling behind. Full train nose at right third, compositional crescent of elevated track, glowing pink sky. No logos or visible text.",
+    "motion": "Track through the depth mesh with image-plane travel (129, 19), dolly factor 0.105, vertical arc 7. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into KINGDOM CENTRE. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Riyadh",
+    "research": [
+      "ry"
+    ],
+    "camera": [
+      129.0,
+      19.0,
+      0.105,
+      7.0
+    ]
+  },
+  {
+    "id": 45,
+    "start": 1605,
+    "end": 1650,
+    "title": "KINGDOM CENTRE",
+    "asset": "s44.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.32,
+      0.18
+    ],
+    "fx": "light",
+    "dark": 0,
+    "kind": 0,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Riyadh night panorama, the distinctive Kingdom Centre tower and its inverted parabolic opening with lit horizontal skybridge, complete from base to top, seen from distant high vantage, flanked by a carpet of warm orange city lights and arched trails of traffic. Actual realistic tower proportions. Deep ultramarine empty sky. No text or graphics.",
+    "motion": "Track through the depth mesh with image-plane travel (-88, 29), dolly factor 0.087, vertical arc 9. Protect all four borders. Ease the warm reflected light across the surfaces and match the curve into THIS IS. 30 fps, use 45 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "Riyadh",
+    "research": [
+      "m"
+    ],
+    "camera": [
+      -88.0,
+      29.0,
+      0.087,
+      9.0
+    ]
+  },
+  {
+    "id": 46,
+    "start": 1650,
+    "end": 1710,
+    "title": "THIS IS",
+    "asset": "s45.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.14
+    ],
+    "fx": "light",
+    "dark": 0,
+    "kind": 2,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Poetic telephoto moonrise over a Saudi dune horizon. Huge luminous warm full moon with real craters emerging from behind a low softly undulating purple desert ridge. Top of moon begins about 43% from top, disk width about 45% of image, visible half of moon glows honey gold. Faint distant tiny caravan silhouettes on the ridge. Deep indigo night sky with subtle stars. Mesmerizing minimalist closing shot.",
+    "motion": "Track through the depth mesh with image-plane travel (0, -56), dolly factor 0.18, vertical arc 4. Protect all four borders. Ease the warm reflected light across the surfaces. 30 fps, use 60 frames. Keep the crest steady and preserve momentum through the hard cut. Avoid morphing and flicker.",
+    "take": "First composition. Full frame.",
+    "province": "",
+    "research": [
+      "des"
+    ],
+    "camera": [
+      0.0,
+      -56.0,
+      0.18,
+      4.0
+    ]
+  },
+  {
+    "id": 47,
+    "start": 1710,
+    "end": 1800,
+    "title": "SAUDI ARABIA",
+    "asset": "s00.png",
+    "sound": "none",
+    "view": "scene",
+    "ink": false,
+    "accent": "none",
+    "anchor": [
+      0.5,
+      0.52
+    ],
+    "crest": 0.46,
+    "framing": "full",
+    "caption": [
+      0.5,
+      0.185
+    ],
+    "fx": "wind",
+    "dark": 0,
+    "kind": 2,
+    "image": "Create ONE single photoreal cinematic travel photograph, exactly wide 16:9 horizontal landscape (1672x941), edge to edge. A frame from a poetic high-end Saudi Arabia tourism film. No lettering, labels, signatures, graphic design, border, watermark or collage. AUTHENTIC immersive tactile detail, saturated restrained film color, rich contrast, exquisite raking light. GRAPHIC MATCH: a single real broad convex crest rises across lower half, its highest point center x50% at y44% from top, tapering to y70% near both sides. Upper field is the real scene with luminous atmospheric depth or bokeh, calm at upper center, no fake arc, no vignettes. Rub al Khali at sunrise. Extreme wide, low-oblique aerial telephoto, a single glowing orange dune crest, its face rippling in beautiful scalloped S curves down to the bottom. Four tiny sharply delineated Arabian dromedaries in single file led by a small Bedouin walker just RIGHT of center atop that ridge against a deep petrol blue and peach gradient real morning sky. Real scale, all silhouettes have breathing room. Long blue-purple shadows down the dune face, airborne sand blowing left, dreamlike, minimal, unforgettable.",
+    "motion": "Track through the depth mesh with image-plane travel (108, -22), dolly factor 0.19, vertical arc 15. Protect all four borders. Drift fine sand left over the ridge. 30 fps, use 90 frames. Continue into the opening frame at unchanged speed and direction. Avoid morphing and flicker. Shoot a continuous 180 frames. Put the first 90 at the end and the rest at the opening.",
+    "take": "First composition. Full frame.",
+    "province": "",
+    "research": [
+      "des"
+    ],
+    "camera": [
+      108.0,
+      -22.0,
+      0.19,
+      15.0
+    ]
+  }
+]

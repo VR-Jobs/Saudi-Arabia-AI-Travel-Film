@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saudi Arabia — A film in 47 shots by Saumio</title>
+<meta name="description" content="Watch a 60-second AI travel film and take it apart, shot by shot. Study the original image prompts, depth maps, camera paths and music, then make your own.">
+<meta property="og:title" content="Saudi Arabia • A film in 47 shots">
+<meta property="og:description" content="How a dune becomes a balloon, a shoreline and a moon. Explore the prompts and edit behind a one-minute AI travel film.">
+<meta property="og:image" content="https://vr-jobs.github.io/Saudi-Arabia-AI-Travel-Film/stills/s00.jpg">
+<meta property="og:url" content="https://vr-jobs.github.io/Saudi-Arabia-AI-Travel-Film/">
+<meta name="theme-color" content="#141410">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="preload" as="image" href="stills/s00.jpg">
+<script defer src="film.js"></script>
+</head>
+<body>
+<header id="top">
+ <img id="hero" alt="A caravan silhouetted on the crest of a sunlit dune" src="stills/s00.jpg">
+ <nav class="row wrap">
+  <a class="brand" href="#top"><img width="42" height="32" src="mark.svg" alt="">Saumio</a>
+  <div class="links row"><a href="#shots">Shot explorer</a><a href="#process">Process</a><a href="#create">Make your own</a><a href="https://github.com/VR-Jobs/Saudi-Arabia-AI-Travel-Film">GitHub <span aria-hidden="true">↗</span></a></div>
+ </nav>
+ <div class="cover wrap">
+  <div class="eyebrow"><i></i> An AI travel film <b>/</b> 01:00</div>
+  <h1>Saudi Arabia</h1>
+  <div class="row start"><button class="watch" id="watch"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 1L13 7 2 13Z" fill="currentColor"/></svg>Watch the film</button>
+  <a href="#shots">Explore 47 shots <span>↓</span></a></div>
+ </div>
+ <div class="switcher row">
+  <a href="#shot-1" id="featured">01 &nbsp; / &nbsp; Empty Quarter</a>
+  <button class="circle" aria-label="Previous featured still" id="back">←</button><button class="circle" aria-label="Next featured still" id="forward">→</button>
+ </div>
+</header>
+<main>
+<section class="wrap" id="shots">
+ <div class="row heading"><div><div class="eyebrow accent">01 &nbsp; / &nbsp; Breakdown</div><h2>Shot explorer</h2></div>
+ <div class="row pick"><select aria-label="Jump to shot" id="jump"></select><button class="circle" aria-label="Previous shot" id="prev">←</button><button class="circle" aria-label="Next shot" id="next">→</button></div></div>
+ <div id="strip" aria-label="Shot thumbnails"></div>
+ <p role="status" id="error" hidden></p>
+ <div class="columns">
+  <div>
+   <div class="stage"><img id="still" src="stills/s00.jpg" alt="Original image preview"><video id="sample" playsinline controls preload="none" src="film.mp4" aria-label="Selected shot in the English film" hidden></video></div>
+   <div class="row bar" id="view"><button data-view="still" aria-pressed="true">Still</button><button data-view="depth" aria-pressed="false">Depth map</button><button data-view="clip" aria-pressed="false">▶ Loop shot</button><a id="share" href="#shot-1">Copy link ↗</a></div>
+   <p id="caption" class="hint"></p>
+  </div>
+  <div id="notes">
+   <div id="timing" class="eyebrow accent"></div><h3 id="title">Saudi Arabia</h3>
+   <div class="row bar" id="mode"><button data-mode="image" aria-pressed="true">Image prompt</button><button data-mode="motion" aria-pressed="false">Motion</button><button data-mode="camera" aria-pressed="false">Camera</button></div>
+   <p id="copytext"></p>
+   <div class="row copyline"><button class="outline" id="copy">Copy prompt</button><span id="credit" class="hint"></span></div>
+  </div>
+ </div>
+ <noscript><a href="https://github.com/VR-Jobs/Saudi-Arabia-AI-Travel-Film/blob/main/saudi/prompts.md">Read the full prompt book on GitHub.</a></noscript>
+</section>
+<section id="process"><div class="wrap">
+ <div class="eyebrow">02 &nbsp; / &nbsp; The process</div>
+ <h2>Follow the curve.</h2>
+ <p class="lead">Look at the crown of the balloon. A second later, it's a beach. A shared shape carries the cut across hundreds of miles.</p>
+ <div class="pair"><a href="#shot-21"><img loading="lazy" src="stills/s20.jpg" alt="A striped balloon crest over AlUla"><span>21 &nbsp; / &nbsp; AlUla ↗</span></a><a href="#shot-22"><img loading="lazy" src="stills/s21.jpg" alt="Curved beach on the Red Sea"><span>22 &nbsp; / &nbsp; Red Sea ↗</span></a></div>
+ <div class="triptych">
+  <article><h3>01. Frame the still</h3><p>Ask for one unlettered image. Place the top of the curve near the middle and leave room for type. Check the outline at thumbnail size before generating the next shot.</p></article>
+  <article><h3>02. Move the camera</h3><p>Project the image onto a mesh using estimated depth. Move the foreground faster than the distance. Watch the balloon seams for stretching and keep all four edges in frame.</p></article>
+  <article><h3>03. Cut on the beat</h3><p>At 120 BPM, two beats take 30 frames. Cut straight to the pale sand at frame 765. The eye follows the same contour while the texture and color change.</p></article>
+ </div>
+ <a class="underline" href="https://github.com/VR-Jobs/Saudi-Arabia-AI-Travel-Film/blob/main/saudi/guide.md">Read the production guide ↗</a>
+</div></section>
+<section id="create" class="wrap">
+ <div class="eyebrow accent">03 &nbsp; / &nbsp; Studio</div>
+ <h2>Make your own film</h2>
+ <div class="columns">
+  <div><p class="lead">Choose a shape your hometown knows. Start with three shots and see if the cut works.</p>
+   <form id="builder">
+    <label>Destination<input id="place" value="Lisbon, Portugal" maxlength="100" required></label>
+    <label>Connecting shape<input id="motif" value="the arch of a yellow tram window" maxlength="160" required></label>
+    <label>Local details<input id="details" value="a tiled doorway, a pastry, a bridge over the Tagus" maxlength="220" required></label>
+   </form>
+  </div>
+  <div class="brief"><div class="eyebrow accent">Your Codex prompt</div><p id="brief"></p>
+   <button id="copybrief" class="watch">Copy brief</button>
+   <p class="hint">Use with the <a href="curve-travel-film.zip" download>Codex skill ↓</a> &nbsp; <a href="https://github.com/VR-Jobs/Saudi-Arabia-AI-Travel-Film#skill">Installation ↗</a></p>
+  </div>
+ </div>
+</section>
+<section class="wrap resources">
+ <div class="eyebrow accent">04 &nbsp; / &nbsp; Resources</div>
+ <h2>Take it apart</h2>
+ <a href="https://github.com/VR-Jobs/Saudi-Arabia-AI-Travel-Film/releases/download/v1.0.0/Saudi-Arabia-English-1080p.mp4">English film <small>1080p &nbsp; MP4 ↓</small></a>
+ <a href="https://github.com/VR-Jobs/Saudi-Arabia-AI-Travel-Film/releases/download/v1.0.0/Saudi-Arabia-Project.zip">Rebuild the film <small>Originals, depth maps, code &nbsp; ZIP ↓</small></a>
+ <a href="https://github.com/VR-Jobs/Saudi-Arabia-AI-Travel-Film/blob/main/saudi/prompts.md">All 47 shots <small>Prompt book ↗</small></a>
+ <a href="https://github.com/VR-Jobs/Saudi-Arabia-AI-Travel-Film/blob/main/saudi/sources.md">Research notes <small>Places &amp; sources ↗</small></a>
+</section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><img width="40" height="30" src="mark.svg" alt="">Saumio</a><p>Independent AI concept film. Imagined scenes inspired by real places.<br>46 generated stills, procedural animation and an original score.</p><a href="#top">Back to top ↑</a></footer>
+<dialog id="cinema" aria-label="Saudi Arabia, English cut"><div class="row"><span>Saudi Arabia &nbsp; / &nbsp; English cut</span><button id="close" aria-label="Close film">Close &nbsp; ✕</button></div><video playsinline controls preload="none" poster="stills/s00.jpg" src="film.mp4" id="film" aria-label="Saudi Arabia, 60 seconds, instrumental music and English location titles"></video><a href="#shot-1" id="inspect">Explore this shot ↓</a></dialog>
+<div id="message" role="status"></div>
+</body></html>

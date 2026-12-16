@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+.venv/
+saudi/assets/
+saudi/depth/
+saudi/film.mp4
+saudi/review.jpg
+saudi/tmp*/

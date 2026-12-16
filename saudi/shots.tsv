@@ -1,0 +1,47 @@
+0	s00	0.46	SAUDI ARABIA	wind	0	2	full	0.5	0.185	0	none	0.5	0.52
+90	s01	0.415	A GRAIN OF SAND	wind	0	0	full	0.5	0.19	0	none	0.5	0.52
+135	s02	0.46	DIRIYAH	light	0	1	full	0.5	0.19	0	none	0.5	0.52
+180	s03	0.46	NAJDI DOORS	glint	0	0	full	0.5	0.19	1	none	0.5	0.52
+210	s04	0.46	AL SADU WEAVING	light	0	0	full	0.5	0.19	0	none	0.5	0.52
+240	s05	0.46	SPINNING WOOL	glint	0	0	full	0.5	0.18	0	none	0.5	0.52
+270	s06	0.46	BURAIDAH MARKET	light	0	0	full	0.5	0.14	0	none	0.5	0.52
+300	s07	0.46	SUKKARI DATES	glint	0	0	full	0.5	0.19	0	none	0.5	0.52
+330	s08	0.46	AL AHSA OASIS	mist	1	1	full	0.5	0.19	0	none	0.5	0.52
+360	s09	0.46	POTTERY	glint	0	0	full	0.5	0.182	0	none	0.5	0.52
+405	s10	0.46	AL QARAH MOUNTAIN	light	0	0	full	0.5	0.695	0	none	0.5	0.52
+435	s11	0.46	JUBBAH ROCK ART	light	1	0	full	0.5	0.19	0	none	0.5	0.52
+465	s12	0.435	THE GREAT NAFUD	wind	1	0	full	0.5	0.19	0	none	0.5	0.52
+495	s13	0.46	NORTHERN SPRING	light	1	0	full	0.5	0.19	0	none	0.5	0.52
+525	s14	0.46	AL JOUF OLIVES	glint	0	0	full	0.31	0.19	0	none	0.5	0.52
+555	s15	0.46	MARID CASTLE	light	0	1	full	0.5	0.147	0	none	0.5	0.52
+585	s16	0.46	WADI AL DISAH	mist	1	0	full	0.49	0.18	0	none	0.5	0.52
+630	s17	0.46	HEGRA	light	1	1	full	0.5	0.19	1	none	0.5	0.52
+675	s18	0.46	LAYERS OF TIME	glint	0	0	full	0.5	0.19	0	none	0.5	0.52
+705	s19	0.46	ELEPHANT ROCK	light	0	0	full	0.5	0.704	0	none	0.5	0.52
+735	s20	0.46	BALLOONS OVER ALULA	mist	1	0	full	0.45	0.15	0	none	0.5	0.52
+765	s21	0.45	THE RED SEA	coast	0	1	full	0.5	0.19	0	none	0.5	0.52
+795	s22	0.46	CORAL REEFS	reef	0	0	full	0.5	0.19	0	none	0.5	0.52
+825	s23	0.46	GREEN SEA TURTLE	reef	0	0	full	0.5	0.19	0	none	0.5	0.52
+855	s24	0.46	FARASAN ISLANDS	water	1	0	full	0.5	0.158	0	none	0.5	0.52
+885	s25	0.46	HISTORIC JEDDAH	light	0	1	full	0.5	0.726	0	none	0.5	0.52
+915	s26	0.46	WOODEN ROSHANS	glint	0	0	full	0.39	0.17	0	none	0.5	0.52
+945	s27	0.46	TAIF ROSES	light	1	0	full	0.5	0.19	0	none	0.5	0.52
+975	s28	0.46	A DROP OF DEW	glint	0	0	full	0.5	0.152	0	flare	0.529	0.317
+1005	s29	0.46	THEE AIN	mist	1	1	full	0.465	0.14	0	none	0.5	0.52
+1050	s30	0.46	AL BAHA FORESTS	mist	1	0	full	0.5	0.19	0	none	0.5	0.52
+1095	s31	0.46	RIJAL ALMAA	light	0	0	full	0.32	0.16	0	none	0.5	0.52
+1140	s32	0.46	AL QATT AL ASIRI	glint	1	0	full	0.5	0.148	1	none	0.5	0.52
+1170	s33	0.46	FIFA MOUNTAINS	mist	1	1	full	0.5	0.19	0	none	0.5	0.52
+1200	s34	0.46	KHAWLANI COFFEE	glint	0	0	full	0.5	0.166	0	none	0.5	0.52
+1245	s35	0.46	THE ROAST	steam	0	0	full	0.49	0.155	0	none	0.5	0.52
+1290	s36	0.46	THE DALLAH	light	0	0	full	0.65	0.185	0	none	0.5	0.52
+1335	s37	0.46	SAUDI COFFEE	steam	0	0	full	0.5	0.167	0	pour	0.717	0.65
+1365	s38	0.46	NAJRAN	light	0	1	full	0.5	0.71	0	none	0.5	0.52
+1395	s39	0.46	PALM WEAVING	glint	0	0	full	0.53	0.14	0	none	0.5	0.52
+1425	s40	0.46	INCENSE	steam	0	0	full	0.51	0.17	0	none	0.5	0.52
+1470	s41	0.46	OUD STRINGS	glint	1	0	full	0.49	0.18	0	none	0.5	0.52
+1515	s42	0.46	RIYADH	glint	1	1	full	0.3	0.18	0	none	0.5	0.52
+1560	s43	0.46	RIYADH METRO	light	1	0	full	0.5	0.154	0	none	0.5	0.52
+1605	s44	0.46	KINGDOM CENTRE	light	0	0	full	0.32	0.18	0	none	0.5	0.52
+1650	s45	0.46	THIS IS	light	0	2	full	0.5	0.14	0	none	0.5	0.52
+1710	s00	0.46	SAUDI ARABIA	wind	0	2	full	0.5	0.185	0	none	0.5	0.52
